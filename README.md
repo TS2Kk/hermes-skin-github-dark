@@ -19,7 +19,7 @@ mkdir -p ~/.hermes/skins
 
 # 下载 skin 文件
 curl -o ~/.hermes/skins/github-dark.yaml \
-  https://raw.githubusercontent.com/Mel-SRK/hermes-skin-github-dark/main/github-dark.yaml
+  https://raw.githubusercontent.com/TS2Kk/hermes-skin-github-dark/main/github-dark.yaml
 ```
 
 ## 激活
